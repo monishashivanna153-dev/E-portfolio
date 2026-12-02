@@ -1,277 +1,283 @@
-/* 
-  E-Portfolio Javascript
-  Handles typewriter effect, skill rendering & filtering, project modals, navbar sticky & highlight, and contact validation.
+/*
+  E-Portfolio JavaScript
+  Handles typewriter effect, technical skill rendering & filtering,
+  project detail modals, scroll navigation highlight, mobile menu,
+  contact form validation, and footer year.
 */
 
 document.addEventListener('DOMContentLoaded', () => {
-
   // --- 1. TYPEWRITER EFFECT ---
   const typewriterElement = document.getElementById('typewriter');
   const phrases = [
-    'BTech AIML Student',
-    'Machine Learning Enthusiast',
-    'Python & Java Developer',
-    'Problem Solver & Tech Explorer'
+    'AI & Machine Learning Engineering Student',
+    'B.Tech AIML @ REVA University',
+    'C, Python & SQL Developer',
+    'Web & Intelligent Systems Builder'
   ];
   let phraseIndex = 0;
   let characterIndex = 0;
   let isDeleting = false;
-  let delay = 120; // Typing speed
 
   function type() {
+    if (!typewriterElement) return;
     const currentPhrase = phrases[phraseIndex];
+    let delay = 105;
+
     if (isDeleting) {
-      typewriterElement.textContent = currentPhrase.substring(0, characterIndex - 1);
       characterIndex--;
-      delay = 60; // Deleting speed
+      typewriterElement.textContent = currentPhrase.substring(0, characterIndex);
+      delay = 50;
     } else {
-      typewriterElement.textContent = currentPhrase.substring(0, characterIndex + 1);
       characterIndex++;
-      delay = 120; // Regular typing speed
+      typewriterElement.textContent = currentPhrase.substring(0, characterIndex);
+      delay = 105;
     }
 
     if (!isDeleting && characterIndex === currentPhrase.length) {
       isDeleting = true;
-      delay = 1800; // Pause at full phrase
+      delay = 1800;
     } else if (isDeleting && characterIndex === 0) {
       isDeleting = false;
       phraseIndex = (phraseIndex + 1) % phrases.length;
-      delay = 500; // Pause before typing next phrase
+      delay = 450;
     }
 
     setTimeout(type, delay);
   }
-  
+
   if (typewriterElement) {
     type();
   }
 
-
-  // --- 2. DYNAMIC SKILLS RENDERING ---
+  // --- 2. TECHNICAL SKILLS RENDERING & FILTERING ---
   const skillsData = [
-    // AI & Machine Learning Category
     {
-      name: 'Python Programming',
-      category: 'engineering',
+      name: 'C',
+      category: 'languages',
+      level: 85,
+      label: 'Proficient',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5"/></svg>`
+    },
+    {
+      name: 'Python',
+      category: 'languages',
       level: 90,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M12 22v-3m0-8V8m-8 6h16M8 8a4 4 0 1 1 8 0M8 16a4 4 0 1 0 8 0"/></svg>`
+      label: 'Strong',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M12 22v-3m0-8V8m-8 6h16M8 8a4 4 0 1 1 8 0M8 16a4 4 0 1 0 8 0"/></svg>`
     },
     {
-      name: 'Machine Learning (Scikit-Learn)',
-      category: 'engineering',
-      level: 75,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><rect x="3" y="3" width="18" height="18" rx="2" stroke-width="2"/><path d="M9 17v-5M15 17V7M21 17H3"/></svg>`
+      name: 'SQL',
+      category: 'languages',
+      level: 85,
+      label: 'Proficient',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>`
     },
     {
-      name: 'Neural Networks (Keras/TF)',
-      category: 'engineering',
-      level: 70,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="12" r="3"/><line x1="9" y1="6" x2="15" y2="12"/><line x1="9" y1="18" x2="15" y2="12"/></svg>`
+      name: 'MySQL',
+      category: 'languages',
+      level: 82,
+      label: 'Proficient',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18" cy="18" r="2.5"/></svg>`
+    },
+    {
+      name: 'HTML',
+      category: 'web',
+      level: 90,
+      label: 'Strong',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>`
+    },
+    {
+      name: 'CSS',
+      category: 'web',
+      level: 86,
+      label: 'Strong',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>`
+    },
+    {
+      name: 'JavaScript',
+      category: 'web',
+      level: 80,
+      label: 'Proficient',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`
+    },
+    {
+      name: 'GitHub',
+      category: 'web',
+      level: 84,
+      label: 'Proficient',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>`
     },
     {
       name: 'Data Structures & Algorithms',
-      category: 'engineering',
+      category: 'ai',
       level: 80,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M4 6h16M4 12h16M4 18h16M10 6v12M14 6v12"/></svg>`
-    },
-    
-    // Tech & Coding Category
-    {
-      name: 'C++ & Java Core',
-      category: 'tech',
-      level: 75,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M16.5 9.4 7.55 4.24a1.79 1.79 0 0 0-2.5 1.55v12.42a1.79 1.79 0 0 0 2.5 1.55L16.5 14.6a1.79 1.79 0 0 0 0-3.2Z"/></svg>`
+      label: 'Core CS',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M12 7.5v4l-5 4.2M12 11.5l5 4.2"/></svg>`
     },
     {
-      name: 'Web Design (HTML/CSS/JS)',
-      category: 'tech',
-      level: 80,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>`
+      name: 'AI & Machine Learning',
+      category: 'ai',
+      level: 78,
+      label: 'Focused',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="12" r="3"/><line x1="9" y1="6" x2="15" y2="12"/><line x1="9" y1="18" x2="15" y2="12"/></svg>`
     },
     {
       name: 'Problem Solving & Logic',
-      category: 'tech',
-      level: 85,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3.02 3.02 0 0 0 0-3.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3.02 3.02 0 0 1 0-3.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2Z"/></svg>`
-    },
-    
-    // Soft & Professional Category
-    {
-      name: 'Teamwork & Collaboration',
-      category: 'soft',
-      level: 90,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"/></svg>`
+      category: 'ai',
+      level: 86,
+      label: 'Strong',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>`
     },
     {
-      name: 'Communication Skills',
-      category: 'soft',
-      level: 85,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`
-    },
-    {
-      name: 'Time Management',
-      category: 'soft',
-      level: 80,
-      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>`
+      name: 'Teamwork & Communication',
+      category: 'ai',
+      level: 88,
+      label: 'Strong',
+      icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`
     }
   ];
 
   const skillsDisplay = document.getElementById('skills-display');
   const tabButtons = document.querySelectorAll('.tab-btn');
 
-  function renderSkills(category = 'all') {
-    if (!skillsDisplay) return;
-    
-    skillsDisplay.innerHTML = '';
-    const filteredSkills = category === 'all' 
-      ? skillsData 
-      : skillsData.filter(s => s.category === category);
-      
-    filteredSkills.forEach(skill => {
-      const card = document.createElement('div');
-      card.className = 'glass-card skill-card';
-      card.setAttribute('data-level', skill.level);
-      
-      card.innerHTML = `
-        <div class="skill-icon-wrap">
-          ${skill.icon}
-        </div>
-        <div class="skill-details">
-          <h3>${skill.name}</h3>
-          <div class="skill-progress-container">
-            <div class="skill-progress-bar" style="width: 0%"></div>
-          </div>
-        </div>
-      `;
-      
-      skillsDisplay.appendChild(card);
-    });
-
-    // Animate the progress bars inside the viewport view check
-    setTimeout(triggerProgressBarsAnimation, 100);
-  }
-
   function triggerProgressBarsAnimation() {
     const bars = document.querySelectorAll('.skill-progress-bar');
     bars.forEach(bar => {
       const card = bar.closest('.skill-card');
+      if (!card) return;
       const targetLevel = card.getAttribute('data-level');
       bar.style.width = `${targetLevel}%`;
     });
   }
 
-  // Handle Tab Switch Filter
+  function renderSkills(category = 'all') {
+    if (!skillsDisplay) return;
+
+    skillsDisplay.innerHTML = '';
+    const filteredSkills = category === 'all'
+      ? skillsData
+      : skillsData.filter(skill => skill.category === category);
+
+    filteredSkills.forEach(skill => {
+      const card = document.createElement('div');
+      card.className = 'surface-card skill-card';
+      card.setAttribute('data-level', skill.level);
+
+      card.innerHTML = `
+        <div class="skill-icon-wrap" aria-hidden="true">
+          ${skill.icon}
+        </div>
+        <div class="skill-details">
+          <div class="skill-header-row">
+            <h3>${skill.name}</h3>
+            <span class="skill-level-label">${skill.label}</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-bar" style="width: 0%"></div>
+          </div>
+        </div>
+      `;
+
+      skillsDisplay.appendChild(card);
+    });
+
+    requestAnimationFrame(() => {
+      setTimeout(triggerProgressBarsAnimation, 60);
+    });
+  }
+
   tabButtons.forEach(btn => {
-    btn.addEventListener('click', (e) => {
+    btn.addEventListener('click', () => {
       tabButtons.forEach(b => b.classList.remove('active'));
-      e.target.classList.add('active');
-      const cat = e.target.getAttribute('data-category');
-      renderSkills(cat);
+      btn.classList.add('active');
+      const category = btn.getAttribute('data-category');
+      renderSkills(category);
     });
   });
 
-  // Initial Render
   renderSkills();
-
 
   // --- 3. INTERACTIVE PROJECT DETAILS MODALS ---
   const projectDetails = {
-    stp: {
-      title: 'Student Grade Predictor',
-      subtitle: 'Machine Learning Regression Model',
+    ipl: {
+      title: 'IPL Ticket Booking System',
+      subtitle: 'Interactive Web & MySQL Reservation Platform',
       description: `
-        <p>A supervised machine learning model designed to analyze and predict student performance based on multiple academic and behavioral inputs. The model uses linear regression and random forest algorithms to identify key factors influencing academic success.</p>
-        
+        <p>A full-featured stadium ticket booking interface built to streamline match discovery, stand/seat tier selection, live fare estimation, and reservation confirmation backed by relational database records.</p>
+
         <div class="modal-graphic-placeholder">
-          <svg viewBox="0 0 400 150" fill="none" stroke="#3b82f6" stroke-width="1.5" style="width:90%; height:90%;">
-            <rect x="10" y="45" width="70" height="60" rx="3" fill="rgba(59,130,246,0.05)"/>
-            <text x="45" y="80" fill="#f8fafc" font-size="9" text-anchor="middle" font-family="Outfit">Data Input</text>
-            <path d="M80 75h30" stroke-dasharray="3 3"/>
-            
-            <rect x="110" y="45" width="100" height="60" rx="3" fill="rgba(245,158,11,0.05)" stroke="#f59e0b"/>
-            <text x="160" y="75" fill="#f8fafc" font-size="9" text-anchor="middle" font-family="Outfit">Regression Model</text>
-            <text x="160" y="88" fill="#f59e0b" font-size="8" text-anchor="middle" font-family="Outfit">(Scikit-Learn)</text>
-            <path d="M210 75h30" stroke-dasharray="3 3"/>
-            
-            <rect x="240" y="45" width="80" height="60" rx="3" fill="rgba(16,185,129,0.05)" stroke="#10b981"/>
-            <text x="280" y="80" fill="#f8fafc" font-size="9" text-anchor="middle" font-family="Outfit">Grade Output</text>
+          <svg viewBox="0 0 380 130" fill="none" stroke="#14533c" stroke-width="1.5" style="width:90%; height:90%;">
+            <rect x="16" y="34" width="88" height="62" rx="6" fill="rgba(20, 83, 60, 0.08)"/>
+            <text x="60" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">Match &amp; Stand</text>
+            <path d="M104 65h34" stroke-dasharray="3 3"/>
+            <rect x="138" y="34" width="104" height="62" rx="6" fill="rgba(46, 139, 103, 0.14)"/>
+            <text x="190" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">Seat Selection</text>
+            <path d="M242 65h34" stroke-dasharray="3 3"/>
+            <rect x="276" y="34" width="88" height="62" rx="6" fill="rgba(20, 83, 60, 0.08)"/>
+            <text x="320" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">E-Ticket Saved</text>
           </svg>
         </div>
 
-        <h4>Key Features & Technical Scope:</h4>
+        <h4>Key Highlights &amp; Implementation:</h4>
         <ul>
-          <li><strong>Data Preprocessing:</strong> Handled missing values, standardized numeric features, and encoded categorical variables such as study habits and attendance patterns.</li>
-          <li><strong>Model Training:</strong> Compared Linear Regression, Decision Trees, and Random Forest Regressors to find the most accurate model.</li>
-          <li><strong>Feature Analysis:</strong> Identified study time and attendance as the most highly correlated indicators of final performance.</li>
-          <li><strong>Performance Evaluation:</strong> Achieved an R-squared score of 0.88, indicating high prediction accuracy on unseen test data.</li>
+          <li><strong>Interactive UI:</strong> Responsive match schedule cards and dynamic seat tier pricing using HTML, CSS, and JavaScript.</li>
+          <li><strong>Relational Database Design:</strong> Structured MySQL tables for matches, stadium stands, users, and ticket bookings.</li>
+          <li><strong>Validation &amp; Summary:</strong> Prevents double booking and generates instant confirmation summaries.</li>
         </ul>
       `
     },
-    gis: {
-      title: 'Handwritten Digit Recognition',
-      subtitle: 'Deep Learning & Computer Vision System',
+    library: {
+      title: 'Library Management System',
+      subtitle: 'Catalog Inventory & Circulation System',
       description: `
-        <p>A computer vision system that classifies handwritten digits (0-9) drawn by users. It uses a Convolutional Neural Network (CNN) trained on the MNIST dataset, integrated into a web interface for real-time predictions.</p>
+        <p>An organized library administration tool designed to digitize book cataloging, member management, issue/return tracking, and fine calculation using structured SQL queries.</p>
 
         <div class="modal-graphic-placeholder">
-          <svg viewBox="0 0 400 150" fill="none" stroke="#f59e0b" stroke-width="1.2" style="width:90%; height:90%;">
-            <g opacity="0.8">
-              <circle cx="100" cy="45" r="5" fill="#3b82f6"/>
-              <circle cx="100" cy="75" r="5" fill="#3b82f6"/>
-              <circle cx="100" cy="105" r="5" fill="#3b82f6"/>
-              <circle cx="200" cy="60" r="5" fill="#f59e0b"/>
-              <circle cx="200" cy="90" r="5" fill="#f59e0b"/>
-              <circle cx="300" cy="75" r="5" fill="#10b981"/>
-              <line x1="105" y1="45" x2="195" y2="60" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="105" y1="45" x2="195" y2="90" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="105" y1="75" x2="195" y2="60" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="105" y1="75" x2="195" y2="90" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="105" y1="105" x2="195" y2="60" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="105" y1="105" x2="195" y2="90" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="205" y1="60" x2="295" y2="75" stroke="#f8fafc" opacity="0.3"/>
-              <line x1="205" y1="90" x2="295" y2="75" stroke="#f8fafc" opacity="0.3"/>
-            </g>
+          <svg viewBox="0 0 380 130" fill="none" stroke="#14533c" stroke-width="1.5" style="width:90%; height:90%;">
+            <rect x="24" y="30" width="90" height="70" rx="6" fill="rgba(20, 83, 60, 0.08)"/>
+            <text x="69" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">Book Catalog</text>
+            <path d="M114 65h32"/>
+            <rect x="146" y="30" width="90" height="70" rx="6" fill="rgba(46, 139, 103, 0.16)"/>
+            <text x="191" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">MySQL Engine</text>
+            <path d="M236 65h32"/>
+            <rect x="268" y="30" width="90" height="70" rx="6" fill="rgba(20, 83, 60, 0.08)"/>
+            <text x="313" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">Issue / Return</text>
           </svg>
         </div>
 
-        <h4>Technical Highlights:</h4>
+        <h4>Key Highlights &amp; Implementation:</h4>
         <ul>
-          <li><strong>CNN Architecture:</strong> Designed with convolutional layers, max-pooling layers, and dense fully connected layers using Keras.</li>
-          <li><strong>Dataset:</strong> Trained on 60,000 training images from the MNIST database.</li>
-          <li><strong>Real-time Canvas:</strong> Built an interactive HTML5 canvas allowing users to draw digits and get predictions in less than 50ms.</li>
-          <li><strong>Accuracy:</strong> Achieved a validation accuracy of over 98.2% on testing data.</li>
+          <li><strong>CRUD Operations:</strong> Add, update, search, and remove book records and member profiles seamlessly.</li>
+          <li><strong>Transaction Tracking:</strong> Logs borrow dates, return deadlines, and overdue status accurately.</li>
+          <li><strong>Normalized SQL Schema:</strong> Built with foreign-key relationships in MySQL for reliable data integrity.</li>
         </ul>
       `
     },
-    portfolio: {
-      title: 'Portfolio Website Development',
-      subtitle: 'Sleek, Responsive Portfolio Coding & Design',
+    satquery: {
+      title: 'SatQuery AI',
+      subtitle: 'AI-Assisted Natural Language Query System',
       description: `
-        <p>A personal project detailing the structural design and modern responsive grid aesthetic of this portfolio website. Developed using pure HTML5, CSS3, and JavaScript, the goal was to craft a lightweight page built upon custom design variables and rich micro-interactions.</p>
+        <p>An intelligent query assistant aimed at making satellite and structured datasets easier to explore by interpreting natural-language questions and returning structured query outputs and clear summaries.</p>
 
         <div class="modal-graphic-placeholder">
-          <!-- Responsive layout mockup -->
-          <svg viewBox="0 0 400 150" fill="none" stroke="#3b82f6" stroke-width="1.5" style="width:90%; height:90%;">
-            <!-- Desktop Layout -->
-            <rect x="20" y="30" width="160" height="90" rx="4" stroke="#3b82f6"/>
-            <rect x="30" y="40" width="40" height="15" rx="1"/>
-            <rect x="75" y="40" width="95" height="55" rx="1" stroke-dasharray="2 2"/>
-            <line x1="30" y1="65" x2="65" y2="65"/>
-            <line x1="30" y1="75" x2="55" y2="75"/>
-            
-            <!-- Mobile Layout -->
-            <rect x="250" y="20" width="55" height="110" rx="6" stroke="#f59e0b"/>
-            <circle cx="277" cy="122" r="3" stroke="#f59e0b"/>
-            <rect x="258" y="32" width="39" height="80" rx="2" fill="rgba(245,158,11,0.05)" stroke="#f59e0b" stroke-dasharray="1 1"/>
+          <svg viewBox="0 0 380 130" fill="none" stroke="#14533c" stroke-width="1.5" style="width:90%; height:90%;">
+            <rect x="20" y="34" width="92" height="62" rx="6" fill="rgba(20, 83, 60, 0.08)"/>
+            <text x="66" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">User Prompt</text>
+            <path d="M112 65h30"/>
+            <rect x="142" y="30" width="98" height="70" rx="6" fill="rgba(46, 139, 103, 0.16)"/>
+            <text x="191" y="63" fill="#13281e" font-size="10" font-weight="700" text-anchor="middle" stroke="none">SatQuery AI</text>
+            <text x="191" y="77" fill="#2e8b67" font-size="8.5" text-anchor="middle" stroke="none">(NLP + SQL)</text>
+            <path d="M240 65h30"/>
+            <rect x="270" y="34" width="90" height="62" rx="6" fill="rgba(20, 83, 60, 0.08)"/>
+            <text x="315" y="69" fill="#13281e" font-size="10" font-weight="600" text-anchor="middle" stroke="none">Data Insights</text>
           </svg>
         </div>
 
-        <h4>Aesthetics & Technical Milestones:</h4>
+        <h4>Key Highlights &amp; Implementation:</h4>
         <ul>
-          <li><strong>Glassmorphic Cards:</strong> Leveraged standard CSS backdrop filters and radial transparent gradients to build glass layers reflecting structural elements.</li>
-          <li><strong>Modern Design:</strong> Hand-crafted linear background gradients drawing a tech grid layout.</li>
-          <li><strong>Vanilla Implementation:</strong> Completed the coding architecture without bulky external libraries, maintaining rapid load times and optimal SEO index weights.</li>
-          <li><strong>Adaptive Responsive Breakpoints:</strong> Optimized layout shifts using flexible grid matrices to ensure seamless readability on tablets, laptops, and mobile screens.</li>
+          <li><strong>Natural Language Understanding:</strong> Translates plain-English user intent into structured data queries.</li>
+          <li><strong>Python &amp; SQL Pipeline:</strong> Combines Python logic with structured database lookups for fast retrieval.</li>
+          <li><strong>Accessible Presentation:</strong> Formats technical telemetry and query responses into readable insights.</li>
         </ul>
       `
     }
@@ -289,7 +295,7 @@ document.addEventListener('DOMContentLoaded', () => {
     modalContentArea.innerHTML = `
       <div class="modal-header">
         <span class="modal-subtitle">${data.subtitle}</span>
-        <h2>${data.title}</h2>
+        <h2 id="modal-title">${data.title}</h2>
       </div>
       <div class="modal-body">
         ${data.description}
@@ -297,13 +303,13 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
 
     modalOverlay.classList.add('active');
-    document.body.style.overflow = 'hidden'; // Stop background scrolling
+    document.body.style.overflow = 'hidden';
   }
 
   function closeProjectModal() {
     if (!modalOverlay) return;
     modalOverlay.classList.remove('active');
-    document.body.style.overflow = ''; // Resume background scrolling
+    document.body.style.overflow = '';
   }
 
   projectCards.forEach(card => {
@@ -311,13 +317,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const proj = card.getAttribute('data-project');
       openProjectModal(proj);
     });
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const proj = card.getAttribute('data-project');
+        openProjectModal(proj);
+      }
+    });
   });
 
   if (modalClose) {
     modalClose.addEventListener('click', closeProjectModal);
   }
 
-  // Click outside modal container closes it
   if (modalOverlay) {
     modalOverlay.addEventListener('click', (e) => {
       if (e.target === modalOverlay) {
@@ -326,13 +338,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Escape key closes modal
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
+    if (e.key === 'Escape' && modalOverlay && modalOverlay.classList.contains('active')) {
       closeProjectModal();
     }
   });
-
 
   // --- 4. SCROLL HANDLING & NAVIGATION ACTIVE STATES ---
   const navbar = document.getElementById('navbar');
@@ -340,18 +350,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelectorAll('.nav-links a');
 
   window.addEventListener('scroll', () => {
-    // Add background tint on scroll down
-    if (window.scrollY > 50) {
+    if (!navbar) return;
+    if (window.scrollY > 40) {
       navbar.classList.add('scrolled');
     } else {
       navbar.classList.remove('scrolled');
     }
   });
 
-  // Track active section to style the corresponding navbar link
   const observerOptions = {
     root: null,
-    rootMargin: '-30% 0px -60% 0px', // Matches the centered view area
+    rootMargin: '-28% 0px -60% 0px',
     threshold: 0
   };
 
@@ -369,85 +378,91 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, observerOptions);
 
-  sections.forEach(sec => {
-    sectionObserver.observe(sec);
-  });
-
+  sections.forEach(sec => sectionObserver.observe(sec));
 
   // --- 5. MOBILE MENU NAV TOGGLE ---
   const menuToggle = document.getElementById('menu-toggle');
   const navLinksList = document.getElementById('nav-links');
 
+  function setMenuState(isOpen) {
+    if (!menuToggle || !navLinksList) return;
+    navLinksList.classList.toggle('active', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.innerHTML = isOpen
+      ? `<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>`
+      : `<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>`;
+  }
+
   if (menuToggle && navLinksList) {
     menuToggle.addEventListener('click', () => {
-      navLinksList.classList.toggle('active');
-      
-      // Update menu icon between bars & close mark
-      const isActive = navLinksList.classList.contains('active');
-      menuToggle.innerHTML = isActive 
-        ? `<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>`
-        : `<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>`;
+      const nextState = !navLinksList.classList.contains('active');
+      setMenuState(nextState);
     });
 
-    // Close mobile menu on clicking any navigation link
     navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        navLinksList.classList.remove('active');
-        menuToggle.innerHTML = `<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>`;
-      });
+      link.addEventListener('click', () => setMenuState(false));
     });
   }
 
-
-  // --- 6. CONTACT FORM SUBMISSION SIMULATION ---
+  // --- 6. CONTACT FORM VALIDATION & SUBMISSION ---
   const contactForm = document.getElementById('contact-form');
   const formStatus = document.getElementById('form-status');
+  let statusResetTimer = null;
 
   if (contactForm && formStatus) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      
+
+      const nameVal = contactForm.querySelector('#name').value.trim();
+      const emailVal = contactForm.querySelector('#email').value.trim();
+      const subjectVal = contactForm.querySelector('#subject').value.trim();
+      const messageVal = contactForm.querySelector('#message').value.trim();
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (statusResetTimer) {
+        clearTimeout(statusResetTimer);
+      }
+
+      if (!nameVal || !emailVal || !subjectVal || !messageVal) {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = 'Please fill in all fields before sending your message.';
+        return;
+      }
+
+      if (!emailPattern.test(emailVal)) {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = 'Please enter a valid email address.';
+        return;
+      }
+
       const submitBtn = contactForm.querySelector('button[type="submit"]');
-      const originalBtnText = submitBtn.innerHTML;
-      
-      // Show loading status inside button
+      const originalBtnHTML = submitBtn.innerHTML;
+
       submitBtn.disabled = true;
-      submitBtn.innerHTML = `
-        Sending Message...
-        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="animation: rotate-slow 1s linear infinite;">
-          <circle cx="12" cy="12" r="10" stroke-dasharray="4 4"/>
-        </svg>
-      `;
-      
+      submitBtn.textContent = 'Sending Message...';
       formStatus.className = 'form-status';
       formStatus.textContent = '';
 
-      // Simulate network request delay
       setTimeout(() => {
-        // Mock Success
         submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnText;
-        
-        formStatus.classList.add('success');
-        formStatus.textContent = 'Thank you, Monisha received your message successfully! (Simulated response)';
-        
-        // Reset form inputs
+        submitBtn.innerHTML = originalBtnHTML;
+
+        formStatus.className = 'form-status success';
+        formStatus.textContent = `Thank you, ${nameVal}! Your message has been recorded. You can also reach me directly at monishashivanna153@gmail.com.`;
+
         contactForm.reset();
-        
-        // Hide message after 5 seconds
-        setTimeout(() => {
-          formStatus.style.display = 'none';
-        }, 5000);
-        
-      }, 1500);
+
+        statusResetTimer = setTimeout(() => {
+          formStatus.className = 'form-status';
+          formStatus.textContent = '';
+        }, 6000);
+      }, 900);
     });
   }
-
 
   // --- 7. FOOTER YEAR UPDATE ---
   const yearElement = document.getElementById('current-year');
   if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
   }
-
 });

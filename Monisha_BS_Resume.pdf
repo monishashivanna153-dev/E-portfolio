@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4905 >>
+stream
+0.985 0.980 0.965 rg 0.00 0.00 595.00 842.00 re f
+0.078 0.325 0.235 rg 0.00 725.00 595.00 117.00 re f
+BT /F2 24 Tf 1.000 1.000 1.000 rg 1 0 0 1 40.00 800.00 Tm (MONISHA B S) Tj ET
+BT /F1 12 Tf 0.930 0.960 0.930 rg 1 0 0 1 40.00 778.00 Tm (AI & Machine Learning Engineering Student | REVA University) Tj ET
+BT /F1 9.5 Tf 0.880 0.940 0.900 rg 1 0 0 1 40.00 752.00 Tm (Email: monishashivanna153@gmail.com   |   Phone: +91 8904120472) Tj ET
+BT /F1 9.5 Tf 0.880 0.940 0.900 rg 1 0 0 1 40.00 738.00 Tm (GitHub: github.com/monishashivanna153-dev   |   Location: Bengaluru, Karnataka, India) Tj ET
+BT /F2 11 Tf 0.078 0.325 0.235 rg 1 0 0 1 40.00 702.00 Tm (CAREER OBJECTIVE) Tj ET
+1.00 w 0.820 0.870 0.840 RG 40.00 697.00 m 555.00 697.00 l S
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 682.00 Tm (Motivated B.Tech Artificial Intelligence & Machine Learning student at REVA University with a strong) Tj ET
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 668.00 Tm (foundation in C, Python, SQL, and web development. Passionate about building intelligent, scalable,) Tj ET
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 654.00 Tm (and ethical software systems that solve real-world problems through data and algorithmic reasoning.) Tj ET
+BT /F2 11 Tf 0.078 0.325 0.235 rg 1 0 0 1 40.00 628.00 Tm (EDUCATION) Tj ET
+1.00 w 0.820 0.870 0.840 RG 40.00 623.00 m 555.00 623.00 l S
+BT /F2 10.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 608.00 Tm (Bachelor of Technology \(B.Tech\) in Artificial Intelligence and Machine Learning) Tj ET
+BT /F2 9.5 Tf 0.180 0.500 0.380 rg 1 0 0 1 455.00 608.00 Tm (2025 - 2029 \(Expected\)) Tj ET
+BT /F1 9.5 Tf 0.290 0.390 0.340 rg 1 0 0 1 40.00 593.00 Tm (REVA University, Bengaluru  |  Current Semester: 2nd Semester) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 48.00 577.00 Tm (- Coursework: Python Programming, C Programming, SQL, Data Structures, Discrete Mathematics,) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 56.00 563.00 Tm (introductory Machine Learning, and Computer Systems.) Tj ET
+BT /F2 11 Tf 0.078 0.325 0.235 rg 1 0 0 1 40.00 538.00 Tm (TECHNICAL SKILLS) Tj ET
+1.00 w 0.820 0.870 0.840 RG 40.00 533.00 m 555.00 533.00 l S
+0.80 w 1.000 1.000 1.000 rg 0.820 0.870 0.840 RG 40.00 456.00 515.00 70.00 re B
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 512.00 Tm (Programming Languages:    C, Python, JavaScript) Tj ET
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 496.00 Tm (Web Technologies:              HTML5, CSS3, Responsive UI Design) Tj ET
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 480.00 Tm (Databases & Tools:             SQL, MySQL, GitHub) Tj ET
+BT /F1 10 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 464.00 Tm (Core Areas:                         Data Structures & Algorithms, AI & Machine Learning Foundations) Tj ET
+BT /F2 11 Tf 0.078 0.325 0.235 rg 1 0 0 1 40.00 430.00 Tm (ACADEMIC & TECHNICAL PROJECTS) Tj ET
+1.00 w 0.820 0.870 0.840 RG 40.00 425.00 m 555.00 425.00 l S
+BT /F2 10.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 410.00 Tm (1. IPL Ticket Booking System) Tj ET
+BT /F1 9 Tf 0.180 0.500 0.380 rg 1 0 0 1 415.00 410.00 Tm (HTML, CSS, JavaScript, MySQL) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 395.00 Tm (- Interactive match ticket reservation flow with stadium tier selection, seat availability checks,) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 60.00 382.00 Tm (dynamic pricing calculation, and structured booking confirmation records.) Tj ET
+BT /F2 10.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 362.00 Tm (2. Library Management System) Tj ET
+BT /F1 9 Tf 0.180 0.500 0.380 rg 1 0 0 1 435.00 362.00 Tm (C / Python, SQL, MySQL) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 347.00 Tm (- Database-backed catalog and circulation system supporting book indexing, member records,) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 60.00 334.00 Tm (issue/return workflows, due-date tracking, and fast SQL search queries.) Tj ET
+BT /F2 10.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 314.00 Tm (3. SatQuery AI) Tj ET
+BT /F1 9 Tf 0.180 0.500 0.380 rg 1 0 0 1 435.00 314.00 Tm (Python, AI/ML, SQL, NLP) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 52.00 299.00 Tm (- AI-assisted natural language query interface designed to translate user prompts into structured) Tj ET
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 60.00 286.00 Tm (queries and readable analytical summaries for satellite and geospatial data.) Tj ET
+BT /F2 11 Tf 0.078 0.325 0.235 rg 1 0 0 1 40.00 260.00 Tm (CURRENTLY LEARNING) Tj ET
+1.00 w 0.820 0.870 0.840 RG 40.00 255.00 m 555.00 255.00 l S
+BT /F1 9.5 Tf 0.070 0.150 0.110 rg 1 0 0 1 40.00 240.00 Tm (Python Programming   |   C Programming   |   SQL   |   Data Structures & Algorithms   |   AI & Machine Learning) Tj ET
+0.80 w 0.820 0.870 0.840 RG 40.00 48.00 m 555.00 48.00 l S
+BT /F1 8.5 Tf 0.290 0.390 0.340 rg 1 0 0 1 40.00 34.00 Tm (Monisha B S  -  B.Tech AI & Machine Learning Portfolio Resume) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5353
+%%EOF

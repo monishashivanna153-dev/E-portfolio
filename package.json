@@ -1,4 +1,11 @@
 {
+  "name": "monisha-e-portfolio",
+  "version": "1.0.0",
+  "description": "Personal E-Portfolio website for Monisha B S, B.Tech AI & Machine Learning student at REVA University.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
   "dependencies": {
     "express": "^5.2.1",
     "localtunnel": "^2.0.2"

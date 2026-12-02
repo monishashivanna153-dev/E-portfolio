@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Monisha, a BTech AIML student at REVA University passionate about Artificial Intelligence, Machine Learning, and programming.">
-  <title>E-Portfolio | Monisha | BTech AIML Student</title>
-  
+  <meta name="description" content="Personal portfolio of Monisha B S, an AI & Machine Learning Engineering Student pursuing B.Tech at REVA University.">
+  <title>Monisha B S | AI &amp; Machine Learning Portfolio</title>
+
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,77 +14,96 @@
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="container nav-container">
-      <a href="#home" class="logo">
-        <!-- AI/Layers Icon -->
-        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <a href="#home" class="logo" aria-label="Monisha B S Portfolio Home">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
         </svg>
-        <span>PORTFOLIO</span>
+        <span>MONISHA B S</span>
       </a>
-      
+
       <ul class="nav-links" id="nav-links">
         <li><a href="#home" class="active">Home</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#learning">Learning</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
+        <li><a href="#resume">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
-        <!-- Menu Icon -->
-        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </button>
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- 1. Home Section -->
   <header class="section hero-wrapper" id="home">
     <div class="container hero-content">
       <div class="hero-text">
         <div class="badge-tag">
-          <span></span>BTech AIML Student
+          <span class="pulse-dot" aria-hidden="true"></span>
+          AI &amp; Machine Learning Engineering Student
         </div>
         <h1 class="hero-title">
-          Hi, I am <span class="gradient-text">Monisha</span>
+          Hi, I am <span class="gradient-text">Monisha B S</span>
         </h1>
-        <div class="hero-subtitle" id="typewriter"></div>
+        <div class="hero-subtitle" id="typewriter" aria-live="polite"></div>
         <p class="hero-description">
-          A BTech Artificial Intelligence & Machine Learning student at REVA University. Passionate about machine learning models, algorithms, data analytics, and modern software development to build smart solutions.
+          A B.Tech Artificial Intelligence &amp; Machine Learning student at REVA University. Passionate about intelligent software engineering, relational databases, clean web interfaces, and machine learning systems that solve real-world problems.
         </p>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">
-            View Work
-            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            Explore Projects
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M5 12h14M12 5l7 7-7 7"/>
             </svg>
           </a>
-          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          <a href="Monisha_BS_Resume.pdf" download="Monisha_B_S_Resume.pdf" class="btn btn-secondary">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+            </svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
         </div>
       </div>
-      
+
       <div class="hero-visual">
-        <div class="structural-cube">
-          <div class="hero-avatar-box">
-            <div class="blueprint-overlay"></div>
-            <div class="avatar-graphic">
-              <!-- AI/Neural Network Graphic SVG -->
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="5" r="3" fill="rgba(59,130,246,0.1)"/>
-                <circle cx="5" cy="12" r="3" fill="rgba(59,130,246,0.1)"/>
-                <circle cx="19" cy="12" r="3" fill="rgba(59,130,246,0.1)"/>
-                <circle cx="12" cy="19" r="3" fill="rgba(59,130,246,0.1)"/>
-                <line x1="12" y1="8" x2="5" y2="12"/>
-                <line x1="12" y1="8" x2="19" y2="12"/>
-                <line x1="5" y1="12" x2="12" y2="19"/>
-                <line x1="19" y1="12" x2="12" y2="19"/>
-                <line x1="12" y1="8" x2="12" y2="19"/>
-                <line x1="5" y1="12" x2="19" y2="12"/>
-              </svg>
-              <span>MONISHA</span>
+        <div class="profile-showcase">
+          <div class="showcase-ring" aria-hidden="true"></div>
+          <div class="hero-profile-card">
+            <div class="profile-card-pattern" aria-hidden="true"></div>
+            <div class="profile-card-inner">
+              <div class="profile-emblem" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="5" r="2.75"/>
+                  <circle cx="5" cy="12" r="2.75"/>
+                  <circle cx="19" cy="12" r="2.75"/>
+                  <circle cx="12" cy="19" r="2.75"/>
+                  <line x1="12" y1="7.75" x2="5" y2="12"/>
+                  <line x1="12" y1="7.75" x2="19" y2="12"/>
+                  <line x1="5" y1="12" x2="12" y2="16.25"/>
+                  <line x1="19" y1="12" x2="12" y2="16.25"/>
+                  <line x1="12" y1="7.75" x2="12" y2="16.25"/>
+                  <line x1="7.75" y1="12" x2="16.25" y2="12"/>
+                </svg>
+              </div>
+              <span class="profile-monogram">MONISHA B S</span>
+              <span class="profile-role-pill">B.Tech AIML &bull; REVA University</span>
+              <div class="profile-mini-stats">
+                <div>
+                  <strong>2025&ndash;2029</strong>
+                  <span>B.Tech Track</span>
+                </div>
+                <div>
+                  <strong>8+</strong>
+                  <span>Core Skills</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -92,73 +111,75 @@
     </div>
   </header>
 
-  <!-- About Me Section -->
-  <section class="section" id="about">
+  <!-- 2. About Me Section -->
+  <section class="section section-alt" id="about">
     <div class="container">
       <div class="section-header">
+        <span class="section-eyebrow">Profile</span>
         <h2 class="section-title">About Me</h2>
-        <p class="subtitle">My journey, engineering vision, and philosophy</p>
+        <p class="subtitle">AI &amp; Machine Learning Engineering Student focused on purposeful software and intelligent systems</p>
       </div>
-      
+
       <div class="about-grid">
-        <div class="glass-card">
+        <div class="surface-card about-vision">
           <h3>My Vision</h3>
           <p>
-            I am a BTech Artificial Intelligence & Machine Learning student at REVA University. I believe that computational intelligence, neural networks, and data analysis have the potential to revolutionize how we solve complex real-world challenges.
+            I am an AI &amp; Machine Learning Engineering Student pursuing my B.Tech in Artificial Intelligence and Machine Learning at REVA University. I believe that computational intelligence, neural networks, and data analysis have the potential to transform how we solve complex real-world challenges.
           </p>
-          <div class="highlight-box">
+          <blockquote class="highlight-box">
             "Artificial Intelligence is not just about writing code; it is about teaching machines to reason, find patterns, and assist human capability."
-          </div>
+          </blockquote>
           <p>
-            I am highly motivated to explore advanced concepts in deep learning, data structures, and algorithmic logic. My goal is to become an expert AI engineer and contribute to the tech community through intelligent, scalable, and ethical AI systems.
+            I am motivated to build strong engineering fundamentals across programming, relational databases, web development, and algorithmic logic. My goal is to grow into an AI engineer who builds reliable, scalable, and ethical software systems.
           </p>
         </div>
-        
-        <div class="about-text glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+
+        <div class="surface-card about-details">
           <div>
             <h3>Quick Details</h3>
-            <p>Here are a few quick facts about my current background and interest areas:</p>
+            <p>Key highlights of my academic focus, technical interests, and background:</p>
           </div>
-          
+
           <div class="quick-facts">
             <div class="fact-item">
-              <div class="fact-icon">
+              <div class="fact-icon" aria-hidden="true">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
                 </svg>
               </div>
               <div class="fact-info">
-                <h4>Focus</h4>
-                <p>AI & Machine Learning</p>
+                <h4>Role</h4>
+                <p>AI &amp; ML Engineering Student</p>
               </div>
             </div>
-            
+
             <div class="fact-item">
-              <div class="fact-icon">
+              <div class="fact-icon" aria-hidden="true">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c0 2 2.5 3 6 3s6-1 6-3v-5"/>
                 </svg>
               </div>
               <div class="fact-info">
-                <h4>Core Interest</h4>
-                <p>Deep Learning & NLP</p>
+                <h4>University</h4>
+                <p>REVA University (2nd Sem)</p>
               </div>
             </div>
-            
+
             <div class="fact-item">
-              <div class="fact-icon">
+              <div class="fact-icon" aria-hidden="true">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path d="M9.663 17h4.673M12 3v1m6.364 1.364-.707.707M21 12h-1M4 12H3m3.364-5.636.707.707M12 18a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/>
                 </svg>
               </div>
               <div class="fact-info">
-                <h4>Coding</h4>
-                <p>Python & Algorithms</p>
+                <h4>Core Stack</h4>
+                <p>C, Python, SQL, Web &amp; MySQL</p>
               </div>
             </div>
-            
+
             <div class="fact-item">
-              <div class="fact-icon">
+              <div class="fact-icon" aria-hidden="true">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/>
                   <circle cx="12" cy="11" r="3"/>
@@ -166,7 +187,7 @@
               </div>
               <div class="fact-info">
                 <h4>Based In</h4>
-                <p>Bengaluru, India</p>
+                <p>Bengaluru, Karnataka, India</p>
               </div>
             </div>
           </div>
@@ -175,38 +196,75 @@
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section class="section" id="skills">
+  <!-- 3. Education Section -->
+  <section class="section" id="education">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">My Skills</h2>
-        <p class="subtitle">Technical proficiencies, tools, and interpersonal attributes</p>
+        <span class="section-eyebrow">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+        <p class="subtitle">Building a strong engineering foundation in Artificial Intelligence and Machine Learning</p>
       </div>
-      
-      <div class="skills-tabs">
-        <button class="tab-btn active" data-category="all">All Skills</button>
-        <button class="tab-btn" data-category="engineering">AI & Machine Learning</button>
-        <button class="tab-btn" data-category="tech">Software & Programming</button>
-        <button class="tab-btn" data-category="soft">General & Soft Skills</button>
-      </div>
-      
-      <div class="skills-display" id="skills-display">
-        <!-- Dynamic Skills Cards will load from JS but structured with classes -->
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-badge" aria-hidden="true">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 2 2.5 3 6 3s6-1 6-3v-5"/>
+            </svg>
+          </div>
+          <div class="surface-card timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2025 &ndash; Present</span>
+              <span class="timeline-status">Undergraduate Degree</span>
+            </div>
+            <h3>B.Tech in Artificial Intelligence and Machine Learning</h3>
+            <div class="timeline-institution">REVA University, Bengaluru</div>
+            <ul class="timeline-details">
+              <li><strong>Current Semester:</strong> 2nd Semester</li>
+              <li><strong>Expected Graduation Year:</strong> 2029</li>
+              <li><strong>Relevant Coursework:</strong> Python Programming, C Programming, SQL &amp; MySQL Databases, Web Technologies (HTML, CSS, JavaScript), Data Structures &amp; Algorithms, Discrete Mathematics, Introductory Machine Learning, and Computer Systems.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Currently Learning Section -->
+  <!-- 4. Technical Skills Section -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Capabilities</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="subtitle">Core programming languages, databases, web technologies, and AI foundations</p>
+      </div>
+
+      <div class="skills-tabs" role="tablist" aria-label="Filter Technical Skills">
+        <button class="tab-btn active" data-category="all" type="button">All Skills</button>
+        <button class="tab-btn" data-category="languages" type="button">Languages &amp; Databases</button>
+        <button class="tab-btn" data-category="web" type="button">Web &amp; Tools</button>
+        <button class="tab-btn" data-category="ai" type="button">AI &amp; Core CS</button>
+      </div>
+
+      <div class="skills-display" id="skills-display">
+        <!-- Dynamic Skill Cards rendered by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Currently Learning Section (Preserved) -->
   <section class="section" id="learning">
     <div class="container">
       <div class="section-header">
+        <span class="section-eyebrow">Continuous Growth</span>
         <h2 class="section-title">Currently Learning</h2>
         <p class="subtitle">Core foundations and emerging technologies I am actively mastering</p>
       </div>
 
       <div class="learning-grid">
         <!-- Card 1: Python Programming -->
-        <article class="glass-card learning-card">
+        <article class="surface-card learning-card">
           <div class="learning-card-top">
             <div class="learning-icon" aria-hidden="true">
               <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -225,7 +283,7 @@
         </article>
 
         <!-- Card 2: C Programming -->
-        <article class="glass-card learning-card">
+        <article class="surface-card learning-card">
           <div class="learning-card-top">
             <div class="learning-icon" aria-hidden="true">
               <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -245,7 +303,7 @@
         </article>
 
         <!-- Card 3: SQL -->
-        <article class="glass-card learning-card">
+        <article class="surface-card learning-card">
           <div class="learning-card-top">
             <div class="learning-icon" aria-hidden="true">
               <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -261,12 +319,12 @@
           <div class="learning-tags">
             <span>Queries</span>
             <span>Joins</span>
-            <span>Schemas</span>
+            <span>MySQL</span>
           </div>
         </article>
 
         <!-- Card 4: Data Structures and Algorithms -->
-        <article class="glass-card learning-card">
+        <article class="surface-card learning-card">
           <div class="learning-card-top">
             <div class="learning-icon" aria-hidden="true">
               <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -288,7 +346,7 @@
         </article>
 
         <!-- Card 5: Artificial Intelligence and Machine Learning -->
-        <article class="glass-card learning-card">
+        <article class="surface-card learning-card">
           <div class="learning-card-top">
             <div class="learning-icon" aria-hidden="true">
               <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -310,217 +368,284 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section class="section" id="projects">
+  <!-- 6. Projects Section -->
+  <section class="section section-alt" id="projects">
     <div class="container">
       <div class="section-header">
+        <span class="section-eyebrow">Portfolio Work</span>
         <h2 class="section-title">Featured Projects</h2>
-        <p class="subtitle">Academic studies and hands-on technical projects</p>
+        <p class="subtitle">Hands-on software, relational database, and AI-powered applications</p>
       </div>
-      
+
       <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="glass-card project-card" data-project="stp">
-          <div class="project-badge">Machine Learning</div>
+        <!-- Project 1: IPL Ticket Booking System -->
+        <article class="surface-card project-card" data-project="ipl" tabindex="0" role="button" aria-label="View details for IPL Ticket Booking System">
+          <div class="project-badge">Web &amp; Database</div>
           <div class="project-blueprint">
-            <!-- ML Schema -->
-            <svg class="visual-schema" viewBox="0 0 200 120">
-              <rect x="20" y="20" width="35" height="25" rx="3" fill="rgba(59,130,246,0.05)"/>
-              <text x="37.5" y="35" fill="#f8fafc" font-size="8" text-anchor="middle">Input</text>
-              <path d="M55 32.5h30" stroke-width="1.5"/>
-              <rect x="85" y="10" width="40" height="45" rx="3" fill="rgba(245,158,11,0.05)" stroke="#f59e0b"/>
-              <text x="105" y="32" fill="#f8fafc" font-size="8" text-anchor="middle">Model</text>
-              <path d="M125 32.5h30" stroke-width="1.5"/>
-              <rect x="155" y="20" width="35" height="25" rx="3" fill="rgba(16,185,129,0.05)" stroke="#10b981"/>
-              <text x="172.5" y="35" fill="#f8fafc" font-size="8" text-anchor="middle">Output</text>
+            <svg class="visual-schema" viewBox="0 0 220 120" aria-hidden="true">
+              <rect x="20" y="22" width="180" height="76" rx="8" stroke-dasharray="3 3"/>
+              <rect x="34" y="36" width="52" height="48" rx="4" fill="rgba(20, 83, 60, 0.08)"/>
+              <circle cx="60" cy="54" r="10" fill="rgba(46, 139, 103, 0.18)"/>
+              <line x1="44" y1="74" x2="76" y2="74" stroke-width="1.5"/>
+              <rect x="98" y="36" width="88" height="18" rx="3"/>
+              <rect x="98" y="62" width="40" height="22" rx="3" fill="rgba(20, 83, 60, 0.14)"/>
+              <rect x="146" y="62" width="40" height="22" rx="3"/>
             </svg>
           </div>
           <div class="project-content">
-            <h3>Student Grade Predictor</h3>
-            <p>A machine learning regression model built with Scikit-learn that analyzes study habits, attendance, and quiz scores to predict final grades.</p>
+            <h3>IPL Ticket Booking System</h3>
+            <p>An interactive stadium seat reservation platform featuring match schedules, stand tier selection, real-time seat availability, dynamic fare calculation, and booking confirmation.</p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-link-indicator">
+                View Details
+                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+              <a href="https://github.com/monishashivanna153-dev" target="_blank" rel="noopener noreferrer" class="project-repo-link" onclick="event.stopPropagation()">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Library Management System -->
+        <article class="surface-card project-card" data-project="library" tabindex="0" role="button" aria-label="View details for Library Management System">
+          <div class="project-badge">Systems &amp; SQL</div>
+          <div class="project-blueprint">
+            <svg class="visual-schema" viewBox="0 0 220 120" aria-hidden="true">
+              <rect x="26" y="24" width="44" height="72" rx="3" fill="rgba(20, 83, 60, 0.08)"/>
+              <line x1="34" y1="40" x2="62" y2="40"/>
+              <line x1="34" y1="52" x2="62" y2="52"/>
+              <line x1="34" y1="64" x2="54" y2="64"/>
+              <path d="M70 60h26" stroke-width="1.5"/>
+              <rect x="96" y="34" width="48" height="52" rx="4" fill="rgba(46, 139, 103, 0.14)"/>
+              <text x="120" y="63" fill="#14533c" font-size="9" font-weight="700" text-anchor="middle" stroke="none">SQL</text>
+              <path d="M144 60h26" stroke-width="1.5"/>
+              <rect x="170" y="24" width="26" height="72" rx="3"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <h3>Library Management System</h3>
+            <p>A relational database and administration application managing book inventories, student memberships, issue/return logs, due-date tracking, and fast catalog search.</p>
+            <div class="project-tags">
+              <span>C / Python</span>
+              <span>SQL</span>
+              <span>MySQL</span>
+              <span>CRUD</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-link-indicator">
+                View Details
+                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+              <a href="https://github.com/monishashivanna153-dev" target="_blank" rel="noopener noreferrer" class="project-repo-link" onclick="event.stopPropagation()">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: SatQuery AI -->
+        <article class="surface-card project-card" data-project="satquery" tabindex="0" role="button" aria-label="View details for SatQuery AI">
+          <div class="project-badge">AI &amp; Intelligence</div>
+          <div class="project-blueprint">
+            <svg class="visual-schema" viewBox="0 0 220 120" aria-hidden="true">
+              <circle cx="52" cy="40" r="7" fill="rgba(20, 83, 60, 0.18)"/>
+              <circle cx="52" cy="80" r="7" fill="rgba(20, 83, 60, 0.18)"/>
+              <circle cx="110" cy="60" r="10" fill="rgba(46, 139, 103, 0.25)"/>
+              <circle cx="168" cy="40" r="7" fill="rgba(20, 83, 60, 0.18)"/>
+              <circle cx="168" cy="80" r="7" fill="rgba(20, 83, 60, 0.18)"/>
+              <line x1="59" y1="40" x2="100" y2="57"/>
+              <line x1="59" y1="80" x2="100" y2="63"/>
+              <line x1="120" y1="57" x2="161" y2="40"/>
+              <line x1="120" y1="63" x2="161" y2="80"/>
+              <circle cx="110" cy="60" r="26" stroke-dasharray="3 3"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <h3>SatQuery AI</h3>
+            <p>An AI-driven natural language query assistant designed to help users explore satellite and structured datasets by converting plain-English questions into actionable insights.</p>
             <div class="project-tags">
               <span>Python</span>
-              <span>Scikit-Learn</span>
-              <span>Regression</span>
+              <span>AI / ML</span>
+              <span>SQL</span>
+              <span>NLP</span>
             </div>
-            <div class="project-link-indicator">
-              Learn More
-              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="glass-card project-card" data-project="gis">
-          <div class="project-badge">Deep Learning</div>
-          <div class="project-blueprint">
-            <!-- Neural Network Schema -->
-            <svg class="visual-schema" viewBox="0 0 200 120">
-              <circle cx="40" cy="30" r="5" fill="var(--primary)"/>
-              <circle cx="40" cy="60" r="5" fill="var(--primary)"/>
-              <circle cx="40" cy="90" r="5" fill="var(--primary)"/>
-              <circle cx="100" cy="45" r="5" fill="var(--accent)"/>
-              <circle cx="100" cy="75" r="5" fill="var(--accent)"/>
-              <circle cx="160" cy="60" r="5" fill="#10b981"/>
-              <line x1="45" y1="30" x2="95" y2="45" stroke-width="0.8"/>
-              <line x1="45" y1="30" x2="95" y2="75" stroke-width="0.8"/>
-              <line x1="45" y1="60" x2="95" y2="45" stroke-width="0.8"/>
-              <line x1="45" y1="60" x2="95" y2="75" stroke-width="0.8"/>
-              <line x1="45" y1="90" x2="95" y2="45" stroke-width="0.8"/>
-              <line x1="45" y1="90" x2="95" y2="75" stroke-width="0.8"/>
-              <line x1="105" y1="45" x2="155" y2="60" stroke-width="0.8"/>
-              <line x1="105" y1="75" x2="155" y2="60" stroke-width="0.8"/>
-            </svg>
-          </div>
-          <div class="project-content">
-            <h3>Handwritten Digit Recognition</h3>
-            <p>An image classification application that uses a Artificial Neural Network (ANN) trained on the MNIST dataset to classify digits drawn in real-time.</p>
-            <div class="project-tags">
-              <span>TensorFlow</span>
-              <span>Keras</span>
-              <span>Computer Vision</span>
-            </div>
-            <div class="project-link-indicator">
-              Learn More
-              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
+            <div class="project-footer">
+              <span class="project-link-indicator">
+                View Details
+                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+              <a href="https://github.com/monishashivanna153-dev" target="_blank" rel="noopener noreferrer" class="project-repo-link" onclick="event.stopPropagation()">GitHub</a>
             </div>
           </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="glass-card project-card" data-project="portfolio">
-          <div class="project-badge">Web Dev</div>
-          <div class="project-blueprint">
-            <!-- Portfolio Web Blueprint Schematic -->
-            <svg class="visual-schema" viewBox="0 0 200 120">
-              <!-- Window outline -->
-              <rect x="20" y="20" width="160" height="80" rx="4"/>
-              <!-- Window header bar -->
-              <line x1="20" y1="35" x2="180" y2="35"/>
-              <circle cx="30" cy="28" r="2"/>
-              <circle cx="38" cy="28" r="2"/>
-              <circle cx="46" cy="28" r="2"/>
-              <!-- Structural layouts inside -->
-              <rect x="35" y="45" width="40" height="45" rx="2" stroke-dasharray="2 2"/>
-              <rect x="85" y="45" width="80" height="15" rx="2"/>
-              <line x1="85" y1="70" x2="165" y2="70" stroke-width="1.5"/>
-              <line x1="85" y1="80" x2="145" y2="80" stroke-width="1.5"/>
-            </svg>
-          </div>
-          <div class="project-content">
-            <h3>Portfolio Website Development</h3>
-            <p>Designed and built a responsive personal portfolio website from scratch to showcase engineering projects, core skills, and academic profile.</p>
-            <div class="project-tags">
-              <span>HTML5</span>
-              <span>Vanilla CSS</span>
-              <span>JavaScript</span>
-            </div>
-            <div class="project-link-indicator">
-              Learn More
-              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </div>
-          </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Project Detail Modals -->
-  <div class="modal-overlay" id="project-modal">
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-container">
-      <button class="modal-close" id="modal-close" aria-label="Close details">
-        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close project details">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M18 6L6 18M6 6l12 12"/>
         </svg>
       </button>
-      
+
       <div id="modal-content-area">
-        <!-- Content will be injected dynamically via JavaScript -->
+        <!-- Populated dynamically via script.js -->
       </div>
     </div>
   </div>
 
-  <!-- Education Section -->
-  <section class="section" id="education">
+  <!-- 7. Resume Section -->
+  <section class="section" id="resume">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Education</h2>
-        <p class="subtitle">My academic history and milestones</p>
+        <span class="section-eyebrow">Curriculum Vitae</span>
+        <h2 class="section-title">Resume</h2>
+        <p class="subtitle">Review a concise summary of my credentials or download the full PDF resume</p>
       </div>
-      
-      <div class="timeline">
-        <!-- Education Item 1 -->
-        <div class="timeline-item">
-          <div class="timeline-badge">
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-              <path d="M6 12v5c0 2 2.5 3 6 3s6-1 6-3v-5"/>
-            </svg>
+
+      <div class="surface-card resume-card">
+        <div class="resume-summary">
+          <div class="resume-header-strip">
+            <div>
+              <h3>Monisha B S</h3>
+              <p>AI &amp; Machine Learning Engineering Student &bull; REVA University</p>
+            </div>
+            <span class="resume-year-badge">B.Tech 2025&ndash;2029</span>
           </div>
-          <div class="glass-card timeline-card">
-            <div class="timeline-date">2025 - Present</div>
-            <h3>Bachelor of Technology (Artificial Intelligence & Machine Learning)</h3>
-            <div class="timeline-institution">REVA University</div>
-            <ul class="timeline-details">
-              <li>Current Semester: 2nd Semester</li>
-              <li>Expected Graduation Year: 2029</li>
-              <li>Coursework includes Python programming, Discrete Mathematics, Data Structures, introductory Machine Learning, and Computer Systems.</li>
-            </ul>
+
+          <div class="resume-highlights">
+            <div class="resume-block">
+              <h4>Education</h4>
+              <p>B.Tech in Artificial Intelligence &amp; Machine Learning, REVA University (2nd Semester).</p>
+            </div>
+            <div class="resume-block">
+              <h4>Technical Stack</h4>
+              <p>C, Python, SQL, HTML, CSS, JavaScript, MySQL, GitHub.</p>
+            </div>
+            <div class="resume-block">
+              <h4>Key Projects</h4>
+              <p>IPL Ticket Booking System, Library Management System, SatQuery AI.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-cta-box">
+          <div class="resume-file-badge">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+            <div>
+              <strong>Monisha_B_S_Resume.pdf</strong>
+              <span>Updated 2026 &bull; Ready for Download</span>
+            </div>
+          </div>
+
+          <div class="resume-actions">
+            <a href="Monisha_BS_Resume.pdf" download="Monisha_B_S_Resume.pdf" class="btn btn-primary" id="download-resume-btn">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              Download Resume (PDF)
+            </a>
+            <a href="Monisha_BS_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              Preview PDF
+            </a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section class="section" id="contact">
+  <!-- 8. Contact Section -->
+  <section class="section section-alt" id="contact">
     <div class="container">
       <div class="section-header">
+        <span class="section-eyebrow">Get In Touch</span>
         <h2 class="section-title">Contact Me</h2>
-        <p class="subtitle">Get in touch for projects, queries, or collaboration opportunities</p>
+        <p class="subtitle">Connect for academic collaborations, software projects, or internship opportunities</p>
       </div>
-      
+
       <div class="contact-grid">
         <!-- Left Side Contact Info -->
         <div class="contact-info-panel">
-          
           <!-- Email Card -->
-          <div class="glass-card contact-card">
-            <div class="contact-card-icon">
+          <div class="surface-card contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
               <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
               </svg>
             </div>
             <div class="contact-card-details">
               <h4>Email</h4>
-              <!-- Please update your email here -->
               <p><a href="mailto:monishashivanna153@gmail.com">monishashivanna153@gmail.com</a></p>
             </div>
           </div>
-          
-          <!-- Phone Card -->
-          <div class="glass-card contact-card">
-            <div class="contact-card-icon">
+
+          <!-- LinkedIn Card -->
+          <div class="surface-card contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </div>
+            <div class="contact-card-details">
+              <h4>LinkedIn</h4>
+              <!-- Update href with your exact LinkedIn profile URL if needed -->
+              <p><a href="https://www.linkedin.com/in/monisha-bs" target="_blank" rel="noopener noreferrer">linkedin.com/in/monisha-bs</a></p>
+            </div>
+          </div>
+
+          <!-- GitHub Card -->
+          <div class="surface-card contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </div>
+            <div class="contact-card-details">
+              <h4>GitHub</h4>
+              <p><a href="https://github.com/monishashivanna153-dev" target="_blank" rel="noopener noreferrer">github.com/monishashivanna153-dev</a></p>
+            </div>
+          </div>
+
+          <!-- Phone Card (Preserved) -->
+          <div class="surface-card contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
               <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
               </svg>
             </div>
             <div class="contact-card-details">
               <h4>Phone</h4>
-              <!-- Please update your phone number here -->
-              <p>+91 8904120472</p>
+              <p><a href="tel:+918904120472">+91 8904120472</a></p>
             </div>
           </div>
-          
-          <!-- Location Card -->
-          <div class="glass-card contact-card">
-            <div class="contact-card-icon">
+
+          <!-- Location Card (Preserved) -->
+          <div class="surface-card contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
               <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/>
                 <circle cx="12" cy="11" r="3"/>
@@ -528,44 +653,45 @@
             </div>
             <div class="contact-card-details">
               <h4>Location</h4>
-              <p>Karnataka, India</p>
+              <p>Bengaluru, Karnataka, India</p>
             </div>
           </div>
-          
         </div>
-        
+
         <!-- Right Side Contact Form -->
-        <div class="glass-card contact-form-card">
-          <form id="contact-form">
+        <div class="surface-card contact-form-card">
+          <h3>Send a Direct Message</h3>
+          <p class="form-intro">Have a project idea or question? Fill out the form below and I will get back to you.</p>
+          <form id="contact-form" novalidate>
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your Name</label>
-                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Your full name" required>
               </div>
               <div class="form-group">
                 <label for="email">Your Email</label>
-                <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
               </div>
             </div>
-            
+
             <div class="form-group">
               <label for="subject">Subject</label>
-              <input type="text" id="subject" class="form-control" placeholder="Collaboration Inquiry" required>
+              <input type="text" id="subject" name="subject" class="form-control" placeholder="Project Collaboration / Opportunity" required>
             </div>
-            
+
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea id="message" class="form-control" placeholder="Hi Monisha, I would like to discuss..." required></textarea>
+              <textarea id="message" name="message" class="form-control" placeholder="Hi Monisha, I would like to connect regarding..." required></textarea>
             </div>
-            
-            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+
+            <button type="submit" class="btn btn-primary btn-full">
               Send Message
-              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
               </svg>
             </button>
-            
-            <div class="form-status" id="form-status"></div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
           </form>
         </div>
       </div>
@@ -575,15 +701,22 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-content">
-      <div class="logo footer-logo">
-        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <a href="#home" class="logo footer-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
         </svg>
-        <span>MONISHA PORTFOLIO</span>
+        <span>MONISHA B S</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="mailto:monishashivanna153@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/monisha-bs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/monishashivanna153-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="Monisha_BS_Resume.pdf" download="Monisha_B_S_Resume.pdf">Resume PDF</a>
       </div>
-      
+
       <p class="footer-copyright">
-        &copy; <span id="current-year"></span> Monisha. All rights reserved. Designed for AI, Machine Learning & Intelligent Tech.
+        &copy; <span id="current-year"></span> Monisha B S. All rights reserved. B.Tech AI &amp; Machine Learning Portfolio.
       </p>
     </div>
   </footer>
