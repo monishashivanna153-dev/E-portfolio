@@ -640,6 +640,108 @@ a {
   transition: width 1.2s cubic-bezier(0.1, 0.8, 0.3, 1);
 }
 
+/* Currently Learning Section details */
+.learning-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.75rem;
+}
+
+.learning-card {
+  flex: 1 1 320px;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  position: relative;
+}
+
+.learning-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.35rem;
+}
+
+.learning-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-sm);
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  transition: var(--transition);
+}
+
+.learning-card:hover .learning-icon {
+  background: rgba(59, 130, 246, 0.16);
+  border-color: var(--primary);
+  color: var(--text-main);
+  transform: scale(1.05);
+}
+
+.learning-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-title);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.22);
+  padding: 0.3rem 0.75rem;
+  border-radius: 50px;
+}
+
+.learning-status span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+  animation: pulse-glow 1.5s infinite;
+}
+
+.learning-card h3 {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
+  transition: var(--transition);
+}
+
+.learning-card:hover h3 {
+  color: var(--primary);
+}
+
+.learning-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.learning-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.learning-tags span {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-muted);
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
 /* Projects Section details */
 .projects-grid {
   display: grid;
@@ -1208,6 +1310,10 @@ textarea.form-control {
     grid-template-columns: 1fr;
     gap: 3rem;
   }
+  .learning-card {
+    flex: 1 1 280px;
+    max-width: 100%;
+  }
 }
 
 @media (max-width: 768px) {
@@ -1246,6 +1352,10 @@ textarea.form-control {
   }
   .menu-toggle {
     display: block;
+  }
+  .learning-card {
+    flex: 1 1 100%;
+    padding: 1.75rem;
   }
   .form-row {
     grid-template-columns: 1fr;
